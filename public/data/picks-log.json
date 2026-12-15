@@ -5031,7 +5031,7 @@
    "away": "PIT",
    "home": "JAX",
    "loggedAt": "2026-12-14T19:44:42.534Z",
-   "lockedAt": null,
+   "lockedAt": "2026-12-15T15:30:43.246Z",
    "spread": 6,
    "total": 37.5,
    "projMargin": 6.3,
@@ -5047,6 +5047,13 @@
    "ou": {
     "side": "over",
     "prob": 0.561
+   },
+   "result": {
+    "homeScore": 27,
+    "awayScore": 9,
+    "ml": "win",
+    "ats": "win",
+    "ou": "loss"
    }
   },
   {
@@ -5112,22 +5119,422 @@
     "ats": "loss",
     "ou": "loss"
    }
+  },
+  {
+   "gameId": "2026_15_ATL_WAS",
+   "season": 2026,
+   "week": 15,
+   "away": "ATL",
+   "home": "WAS",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 5.5,
+   "total": 41.5,
+   "projMargin": 4.3,
+   "projTotal": 42.4,
+   "ml": {
+    "side": "home",
+    "prob": 0.626
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.534
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.527
+   }
+  },
+  {
+   "gameId": "2026_15_BAL_PIT",
+   "season": 2026,
+   "week": 15,
+   "away": "BAL",
+   "home": "PIT",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 2.5,
+   "total": 38.5,
+   "projMargin": 3.4,
+   "projTotal": 40.7,
+   "ml": {
+    "side": "home",
+    "prob": 0.598
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.526
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.566
+   }
+  },
+  {
+   "gameId": "2026_15_CHI_BUF",
+   "season": 2026,
+   "week": 15,
+   "away": "CHI",
+   "home": "BUF",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 2.5,
+   "total": 56.5,
+   "projMargin": 3.1,
+   "projTotal": 54.7,
+   "ml": {
+    "side": "home",
+    "prob": 0.59
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.517
+   },
+   "ou": {
+    "side": "under",
+    "prob": 0.556
+   }
+  },
+  {
+   "gameId": "2026_15_CIN_CAR",
+   "season": 2026,
+   "week": 15,
+   "away": "CIN",
+   "home": "CAR",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": -3.5,
+   "total": 55.5,
+   "projMargin": -2.9,
+   "projTotal": 56.2,
+   "ml": {
+    "side": "away",
+    "prob": 0.584
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.519
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.521
+   }
+  },
+  {
+   "gameId": "2026_15_CLE_NYG",
+   "season": 2026,
+   "week": 15,
+   "away": "CLE",
+   "home": "NYG",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 3,
+   "total": 39.5,
+   "projMargin": 1.8,
+   "projTotal": 40.6,
+   "ml": {
+    "side": "home",
+    "prob": 0.554
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.534
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.535
+   }
+  },
+  {
+   "gameId": "2026_15_DAL_LA",
+   "season": 2026,
+   "week": 15,
+   "away": "DAL",
+   "home": "LA",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 3.5,
+   "total": 51.5,
+   "projMargin": 5.1,
+   "projTotal": 51.7,
+   "ml": {
+    "side": "home",
+    "prob": 0.648
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.548
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.507
+   }
+  },
+  {
+   "gameId": "2026_15_DEN_LV",
+   "season": 2026,
+   "week": 15,
+   "away": "DEN",
+   "home": "LV",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": -6.5,
+   "total": 44.5,
+   "projMargin": -5.7,
+   "projTotal": 46.7,
+   "ml": {
+    "side": "away",
+    "prob": 0.664
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.523
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.566
+   }
+  },
+  {
+   "gameId": "2026_15_DET_MIN",
+   "season": 2026,
+   "week": 15,
+   "away": "DET",
+   "home": "MIN",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 3.5,
+   "total": 45.5,
+   "projMargin": 2.4,
+   "projTotal": 44.1,
+   "ml": {
+    "side": "home",
+    "prob": 0.57
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.533
+   },
+   "ou": {
+    "side": "under",
+    "prob": 0.544
+   }
+  },
+  {
+   "gameId": "2026_15_IND_TEN",
+   "season": 2026,
+   "week": 15,
+   "away": "IND",
+   "home": "TEN",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": -1.5,
+   "total": 48.5,
+   "projMargin": -1,
+   "projTotal": 47.9,
+   "ml": {
+    "side": "away",
+    "prob": 0.529
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.515
+   },
+   "ou": {
+    "side": "under",
+    "prob": 0.519
+   }
+  },
+  {
+   "gameId": "2026_15_JAX_HOU",
+   "season": 2026,
+   "week": 15,
+   "away": "JAX",
+   "home": "HOU",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 3.5,
+   "total": 43.5,
+   "projMargin": 0.3,
+   "projTotal": 43.9,
+   "ml": {
+    "side": "home",
+    "prob": 0.509
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.594
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.514
+   }
+  },
+  {
+   "gameId": "2026_15_MIA_GB",
+   "season": 2026,
+   "week": 15,
+   "away": "MIA",
+   "home": "GB",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 13.5,
+   "total": 43.5,
+   "projMargin": 11.7,
+   "projTotal": 43.5,
+   "ml": {
+    "side": "home",
+    "prob": 0.806
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.554
+   },
+   "ou": {
+    "side": "under",
+    "prob": 0.501
+   }
+  },
+  {
+   "gameId": "2026_15_NE_KC",
+   "season": 2026,
+   "week": 15,
+   "away": "NE",
+   "home": "KC",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 10.5,
+   "total": 38.5,
+   "projMargin": 8.8,
+   "projTotal": 41.1,
+   "ml": {
+    "side": "home",
+    "prob": 0.743
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.55
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.581
+   }
+  },
+  {
+   "gameId": "2026_15_NO_TB",
+   "season": 2026,
+   "week": 15,
+   "away": "NO",
+   "home": "TB",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": 6.5,
+   "total": 42.5,
+   "projMargin": 6.3,
+   "projTotal": 42.8,
+   "ml": {
+    "side": "home",
+    "prob": 0.679
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.507
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.509
+   }
+  },
+  {
+   "gameId": "2026_15_NYJ_ARI",
+   "season": 2026,
+   "week": 15,
+   "away": "NYJ",
+   "home": "ARI",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": -3.5,
+   "total": 43.5,
+   "projMargin": -3.1,
+   "projTotal": 44.9,
+   "ml": {
+    "side": "away",
+    "prob": 0.592
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.511
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.544
+   }
+  },
+  {
+   "gameId": "2026_15_SEA_PHI",
+   "season": 2026,
+   "week": 15,
+   "away": "SEA",
+   "home": "PHI",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": -11.5,
+   "total": 39.5,
+   "projMargin": -11.5,
+   "projTotal": 38.4,
+   "ml": {
+    "side": "away",
+    "prob": 0.803
+   },
+   "ats": {
+    "side": "home",
+    "prob": 0.5
+   },
+   "ou": {
+    "side": "under",
+    "prob": 0.533
+   }
+  },
+  {
+   "gameId": "2026_15_SF_LAC",
+   "season": 2026,
+   "week": 15,
+   "away": "SF",
+   "home": "LAC",
+   "loggedAt": "2026-12-15T15:30:43.246Z",
+   "lockedAt": null,
+   "spread": -11.5,
+   "total": 49.5,
+   "projMargin": -11.9,
+   "projTotal": 49.9,
+   "ml": {
+    "side": "away",
+    "prob": 0.812
+   },
+   "ats": {
+    "side": "away",
+    "prob": 0.513
+   },
+   "ou": {
+    "side": "over",
+    "prob": 0.512
+   }
   }
  ],
  "record": {
   "ml": {
-   "w": 107,
+   "w": 108,
    "l": 51,
    "p": 1
   },
   "ats": {
-   "w": 80,
+   "w": 81,
    "l": 75,
    "p": 4
   },
   "ou": {
    "w": 73,
-   "l": 86,
+   "l": 87,
    "p": 0
   },
   "atsConf": {
@@ -5137,11 +5544,11 @@
   },
   "ouConf": {
    "w": 23,
-   "l": 21,
+   "l": 22,
    "p": 0
   },
   "mlConf": {
-   "w": 44,
+   "w": 45,
    "l": 11,
    "p": 0
   }
