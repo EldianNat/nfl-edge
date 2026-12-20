@@ -5126,7 +5126,7 @@
    "week": 15,
    "away": "ATL",
    "home": "WAS",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": 5.5,
    "total": 41.5,
@@ -5151,7 +5151,7 @@
    "week": 15,
    "away": "BAL",
    "home": "PIT",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": 2.5,
    "total": 40.5,
@@ -5177,7 +5177,7 @@
    "away": "CHI",
    "home": "BUF",
    "loggedAt": "2026-12-19T21:31:22.733Z",
-   "lockedAt": null,
+   "lockedAt": "2026-12-20T05:23:48.759Z",
    "spread": 3,
    "total": 56.5,
    "projMargin": 3.4,
@@ -5193,6 +5193,13 @@
    "ou": {
     "side": "under",
     "prob": 0.556
+   },
+   "result": {
+    "homeScore": 34,
+    "awayScore": 28,
+    "ml": "win",
+    "ats": "win",
+    "ou": "loss"
    }
   },
   {
@@ -5201,19 +5208,19 @@
    "week": 15,
    "away": "CIN",
    "home": "CAR",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
-   "spread": -3.5,
+   "spread": -3,
    "total": 55.5,
-   "projMargin": -2.8,
+   "projMargin": -2.5,
    "projTotal": 56.2,
    "ml": {
     "side": "away",
-    "prob": 0.584
+    "prob": 0.575
    },
    "ats": {
     "side": "home",
-    "prob": 0.519
+    "prob": 0.513
    },
    "ou": {
     "side": "over",
@@ -5226,19 +5233,19 @@
    "week": 15,
    "away": "CLE",
    "home": "NYG",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
-   "spread": 3,
+   "spread": 2.5,
    "total": 41.5,
-   "projMargin": 1.8,
+   "projMargin": 1.5,
    "projTotal": 41.9,
    "ml": {
     "side": "home",
-    "prob": 0.554
+    "prob": 0.545
    },
    "ats": {
     "side": "away",
-    "prob": 0.535
+    "prob": 0.529
    },
    "ou": {
     "side": "over",
@@ -5251,12 +5258,12 @@
    "week": 15,
    "away": "DAL",
    "home": "LA",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": 3.5,
    "total": 51.5,
    "projMargin": 5.1,
-   "projTotal": 51.8,
+   "projTotal": 51.7,
    "ml": {
     "side": "home",
     "prob": 0.648
@@ -5276,7 +5283,7 @@
    "week": 15,
    "away": "DEN",
    "home": "LV",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": -7,
    "total": 45.5,
@@ -5301,7 +5308,7 @@
    "week": 15,
    "away": "DET",
    "home": "MIN",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": 4.5,
    "total": 44.5,
@@ -5317,7 +5324,7 @@
    },
    "ou": {
     "side": "under",
-    "prob": 0.532
+    "prob": 0.531
    }
   },
   {
@@ -5326,7 +5333,7 @@
    "week": 15,
    "away": "IND",
    "home": "TEN",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": -1.5,
    "total": 47.5,
@@ -5338,7 +5345,7 @@
    },
    "ats": {
     "side": "home",
-    "prob": 0.515
+    "prob": 0.516
    },
    "ou": {
     "side": "under",
@@ -5351,7 +5358,7 @@
    "week": 15,
    "away": "JAX",
    "home": "HOU",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": 4.5,
    "total": 40.5,
@@ -5376,12 +5383,12 @@
    "week": 15,
    "away": "MIA",
    "home": "GB",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": 13.5,
-   "total": 42.5,
+   "total": 43.5,
    "projMargin": 11.7,
-   "projTotal": 42.9,
+   "projTotal": 43.5,
    "ml": {
     "side": "home",
     "prob": 0.807
@@ -5391,8 +5398,8 @@
     "prob": 0.553
    },
    "ou": {
-    "side": "over",
-    "prob": 0.511
+    "side": "under",
+    "prob": 0.501
    }
   },
   {
@@ -5401,7 +5408,7 @@
    "week": 15,
    "away": "NE",
    "home": "KC",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": 10.5,
    "total": 37.5,
@@ -5409,7 +5416,7 @@
    "projTotal": 40.6,
    "ml": {
     "side": "home",
-    "prob": 0.743
+    "prob": 0.742
    },
    "ats": {
     "side": "away",
@@ -5426,23 +5433,23 @@
    "week": 15,
    "away": "NO",
    "home": "TB",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
-   "spread": 6.5,
+   "spread": 7,
    "total": 42.5,
-   "projMargin": 6.3,
+   "projMargin": 6.6,
    "projTotal": 42.8,
    "ml": {
     "side": "home",
-    "prob": 0.679
+    "prob": 0.687
    },
    "ats": {
     "side": "away",
-    "prob": 0.506
+    "prob": 0.512
    },
    "ou": {
     "side": "over",
-    "prob": 0.509
+    "prob": 0.51
    }
   },
   {
@@ -5451,12 +5458,12 @@
    "week": 15,
    "away": "NYJ",
    "home": "ARI",
-   "loggedAt": "2026-12-19T21:31:22.733Z",
+   "loggedAt": "2026-12-20T05:23:48.759Z",
    "lockedAt": null,
    "spread": -4.5,
    "total": 43.5,
    "projMargin": -3.8,
-   "projTotal": 45,
+   "projTotal": 44.9,
    "ml": {
     "side": "away",
     "prob": 0.61
@@ -5477,7 +5484,7 @@
    "away": "SEA",
    "home": "PHI",
    "loggedAt": "2026-12-19T21:31:22.733Z",
-   "lockedAt": null,
+   "lockedAt": "2026-12-20T05:23:48.759Z",
    "spread": -11.5,
    "total": 40.5,
    "projMargin": -11.5,
@@ -5493,6 +5500,13 @@
    "ou": {
     "side": "under",
     "prob": 0.545
+   },
+   "result": {
+    "homeScore": 17,
+    "awayScore": 25,
+    "ml": "win",
+    "ats": "win",
+    "ou": "loss"
    }
   },
   {
@@ -5530,18 +5544,18 @@
  ],
  "record": {
   "ml": {
-   "w": 109,
+   "w": 111,
    "l": 51,
    "p": 1
   },
   "ats": {
-   "w": 81,
+   "w": 83,
    "l": 75,
    "p": 5
   },
   "ou": {
    "w": 74,
-   "l": 87,
+   "l": 89,
    "p": 0
   },
   "atsConf": {
@@ -5551,11 +5565,11 @@
   },
   "ouConf": {
    "w": 23,
-   "l": 22,
+   "l": 24,
    "p": 0
   },
   "mlConf": {
-   "w": 46,
+   "w": 47,
    "l": 11,
    "p": 0
   }
