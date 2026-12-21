@@ -5478,12 +5478,12 @@
    "week": 15,
    "away": "NE",
    "home": "KC",
-   "loggedAt": "2026-12-21T10:56:45.920Z",
+   "loggedAt": "2026-12-21T21:11:21.259Z",
    "lockedAt": null,
    "spread": 10.5,
-   "total": 37.5,
+   "total": 36.5,
    "projMargin": 8.7,
-   "projTotal": 40.4,
+   "projTotal": 39.8,
    "ml": {
     "side": "home",
     "prob": 0.739
@@ -5494,7 +5494,7 @@
    },
    "ou": {
     "side": "over",
-    "prob": 0.589
+    "prob": 0.6
    }
   },
   {
