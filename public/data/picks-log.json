@@ -5143,6 +5143,13 @@
    "ou": {
     "side": "over",
     "prob": 0.5
+   },
+   "result": {
+    "homeScore": 21,
+    "awayScore": 22,
+    "ml": "loss",
+    "ats": "win",
+    "ou": "loss"
    }
   },
   {
@@ -5168,6 +5175,13 @@
    "ou": {
     "side": "over",
     "prob": 0.553
+   },
+   "result": {
+    "homeScore": 13,
+    "awayScore": 13,
+    "ml": "push",
+    "ats": "loss",
+    "ou": "loss"
    }
   },
   {
@@ -5225,6 +5239,13 @@
    "ou": {
     "side": "over",
     "prob": 0.52
+   },
+   "result": {
+    "homeScore": 45,
+    "awayScore": 20,
+    "ml": "loss",
+    "ats": "win",
+    "ou": "win"
    }
   },
   {
@@ -5250,6 +5271,13 @@
    "ou": {
     "side": "over",
     "prob": 0.51
+   },
+   "result": {
+    "homeScore": 21,
+    "awayScore": 13,
+    "ml": "win",
+    "ats": "loss",
+    "ou": "loss"
    }
   },
   {
@@ -5259,7 +5287,7 @@
    "away": "DAL",
    "home": "LA",
    "loggedAt": "2026-12-20T19:25:19.932Z",
-   "lockedAt": null,
+   "lockedAt": "2026-12-21T00:32:10.220Z",
    "spread": 3.5,
    "total": 51.5,
    "projMargin": 5.1,
@@ -5275,6 +5303,13 @@
    "ou": {
     "side": "over",
     "prob": 0.505
+   },
+   "result": {
+    "homeScore": 30,
+    "awayScore": 23,
+    "ml": "win",
+    "ats": "win",
+    "ou": "win"
    }
   },
   {
@@ -5284,7 +5319,7 @@
    "away": "DEN",
    "home": "LV",
    "loggedAt": "2026-12-20T19:25:19.932Z",
-   "lockedAt": null,
+   "lockedAt": "2026-12-21T00:32:10.220Z",
    "spread": -6.5,
    "total": 44.5,
    "projMargin": -5.7,
@@ -5308,12 +5343,12 @@
    "week": 15,
    "away": "DET",
    "home": "MIN",
-   "loggedAt": "2026-12-20T19:25:19.932Z",
+   "loggedAt": "2026-12-21T00:32:10.220Z",
    "lockedAt": null,
    "spread": 3.5,
-   "total": 45.5,
+   "total": 46.5,
    "projMargin": 2.4,
-   "projTotal": 44,
+   "projTotal": 44.5,
    "ml": {
     "side": "home",
     "prob": 0.57
@@ -5324,7 +5359,7 @@
    },
    "ou": {
     "side": "under",
-    "prob": 0.546
+    "prob": 0.56
    }
   },
   {
@@ -5350,6 +5385,13 @@
    "ou": {
     "side": "over",
     "prob": 0.505
+   },
+   "result": {
+    "homeScore": 20,
+    "awayScore": 14,
+    "ml": "loss",
+    "ats": "win",
+    "ou": "loss"
    }
   },
   {
@@ -5375,6 +5417,13 @@
    "ou": {
     "side": "over",
     "prob": 0.549
+   },
+   "result": {
+    "homeScore": 10,
+    "awayScore": 16,
+    "ml": "loss",
+    "ats": "win",
+    "ou": "loss"
    }
   },
   {
@@ -5400,6 +5449,13 @@
    "ou": {
     "side": "under",
     "prob": 0.503
+   },
+   "result": {
+    "homeScore": 28,
+    "awayScore": 7,
+    "ml": "win",
+    "ats": "loss",
+    "ou": "win"
    }
   },
   {
@@ -5408,19 +5464,19 @@
    "week": 15,
    "away": "NE",
    "home": "KC",
-   "loggedAt": "2026-12-20T19:25:19.932Z",
+   "loggedAt": "2026-12-21T00:32:10.220Z",
    "lockedAt": null,
    "spread": 10.5,
    "total": 37.5,
-   "projMargin": 8.8,
+   "projMargin": 8.7,
    "projTotal": 40.4,
    "ml": {
     "side": "home",
-    "prob": 0.742
+    "prob": 0.74
    },
    "ats": {
     "side": "away",
-    "prob": 0.55
+    "prob": 0.553
    },
    "ou": {
     "side": "over",
@@ -5450,6 +5506,13 @@
    "ou": {
     "side": "over",
     "prob": 0.509
+   },
+   "result": {
+    "homeScore": 20,
+    "awayScore": 32,
+    "ml": "loss",
+    "ats": "win",
+    "ou": "win"
    }
   },
   {
@@ -5459,7 +5522,7 @@
    "away": "NYJ",
    "home": "ARI",
    "loggedAt": "2026-12-20T19:25:19.932Z",
-   "lockedAt": null,
+   "lockedAt": "2026-12-21T00:32:10.220Z",
    "spread": -4.5,
    "total": 42.5,
    "projMargin": -3.8,
@@ -5475,6 +5538,13 @@
    "ou": {
     "side": "over",
     "prob": 0.554
+   },
+   "result": {
+    "homeScore": 14,
+    "awayScore": 35,
+    "ml": "win",
+    "ats": "loss",
+    "ou": "win"
    }
   },
   {
@@ -5544,33 +5614,33 @@
  ],
  "record": {
   "ml": {
-   "w": 111,
-   "l": 51,
-   "p": 1
+   "w": 115,
+   "l": 56,
+   "p": 2
   },
   "ats": {
-   "w": 83,
-   "l": 75,
+   "w": 89,
+   "l": 79,
    "p": 5
   },
   "ou": {
-   "w": 74,
-   "l": 89,
+   "w": 79,
+   "l": 94,
    "p": 0
   },
   "atsConf": {
-   "w": 12,
-   "l": 14,
+   "w": 14,
+   "l": 15,
    "p": 1
   },
   "ouConf": {
-   "w": 23,
-   "l": 24,
+   "w": 24,
+   "l": 26,
    "p": 0
   },
   "mlConf": {
-   "w": 47,
-   "l": 11,
+   "w": 48,
+   "l": 12,
    "p": 0
   }
  }
