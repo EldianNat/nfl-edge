@@ -6151,7 +6151,7 @@
    "away": "BAL",
    "home": "CIN",
    "loggedAt": "2026-12-31T23:46:12.136Z",
-   "lockedAt": null,
+   "lockedAt": "2027-01-01T07:20:45.180Z",
    "spread": 10.5,
    "total": 51.5,
    "projMargin": 9,
@@ -6167,6 +6167,13 @@
    "ou": {
     "side": "over",
     "prob": 0.512
+   },
+   "result": {
+    "homeScore": 37,
+    "awayScore": 30,
+    "ml": "win",
+    "ats": "win",
+    "ou": "win"
    }
   },
   {
@@ -6175,12 +6182,12 @@
    "week": 17,
    "away": "BUF",
    "home": "MIA",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -16.5,
-   "total": 43.5,
+   "total": 44.5,
    "projMargin": -14.6,
-   "projTotal": 45.5,
+   "projTotal": 46.1,
    "ml": {
     "side": "away",
     "prob": 0.861
@@ -6191,7 +6198,7 @@
    },
    "ou": {
     "side": "over",
-    "prob": 0.56
+    "prob": 0.548
    }
   },
   {
@@ -6200,7 +6207,7 @@
    "week": 17,
    "away": "DEN",
    "home": "NE",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -2.5,
    "total": 38.5,
@@ -6216,7 +6223,7 @@
    },
    "ou": {
     "side": "over",
-    "prob": 0.584
+    "prob": 0.585
    }
   },
   {
@@ -6225,7 +6232,7 @@
    "week": 17,
    "away": "DET",
    "home": "CHI",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": 5.5,
    "total": 49.5,
@@ -6250,7 +6257,7 @@
    "week": 17,
    "away": "HOU",
    "home": "GB",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": 3.5,
    "total": 40.5,
@@ -6262,7 +6269,7 @@
    },
    "ats": {
     "side": "home",
-    "prob": 0.504
+    "prob": 0.503
    },
    "ou": {
     "side": "over",
@@ -6275,12 +6282,12 @@
    "week": 17,
    "away": "IND",
    "home": "CLE",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": 6.5,
    "total": 41.5,
    "projMargin": 6.2,
-   "projTotal": 41.5,
+   "projTotal": 41.4,
    "ml": {
     "side": "home",
     "prob": 0.676
@@ -6291,7 +6298,7 @@
    },
    "ou": {
     "side": "under",
-    "prob": 0.501
+    "prob": 0.502
    }
   },
   {
@@ -6300,15 +6307,15 @@
    "week": 17,
    "away": "KC",
    "home": "LAC",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -7.5,
    "total": 43.5,
-   "projMargin": -8.5,
+   "projMargin": -8.4,
    "projTotal": 42.2,
    "ml": {
     "side": "away",
-    "prob": 0.735
+    "prob": 0.734
    },
    "ats": {
     "side": "away",
@@ -6325,7 +6332,7 @@
    "week": 17,
    "away": "LA",
    "home": "TB",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -3.5,
    "total": 40.5,
@@ -6350,7 +6357,7 @@
    "week": 17,
    "away": "LV",
    "home": "ARI",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -4.5,
    "total": 46.5,
@@ -6362,7 +6369,7 @@
    },
    "ats": {
     "side": "home",
-    "prob": 0.513
+    "prob": 0.512
    },
    "ou": {
     "side": "over",
@@ -6375,12 +6382,12 @@
    "week": 17,
    "away": "MIN",
    "home": "NYJ",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -3.5,
    "total": 38.5,
    "projMargin": -2.3,
-   "projTotal": 37.6,
+   "projTotal": 37.7,
    "ml": {
     "side": "away",
     "prob": 0.567
@@ -6400,7 +6407,7 @@
    "week": 17,
    "away": "NO",
    "home": "ATL",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -2.5,
    "total": 45.5,
@@ -6416,7 +6423,7 @@
    },
    "ou": {
     "side": "under",
-    "prob": 0.505
+    "prob": 0.506
    }
   },
   {
@@ -6425,7 +6432,7 @@
    "week": 17,
    "away": "NYG",
    "home": "DAL",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": 3,
    "total": 53.5,
@@ -6441,7 +6448,7 @@
    },
    "ou": {
     "side": "over",
-    "prob": 0.525
+    "prob": 0.526
    }
   },
   {
@@ -6450,23 +6457,23 @@
    "week": 17,
    "away": "PHI",
    "home": "SF",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
-   "spread": 16.5,
-   "total": 40.5,
-   "projMargin": 16.3,
-   "projTotal": 43.8,
+   "spread": 15.5,
+   "total": 38.5,
+   "projMargin": 15.7,
+   "projTotal": 42.6,
    "ml": {
     "side": "home",
-    "prob": 0.887
+    "prob": 0.878
    },
    "ats": {
-    "side": "away",
-    "prob": 0.505
+    "side": "home",
+    "prob": 0.507
    },
    "ou": {
     "side": "over",
-    "prob": 0.599
+    "prob": 0.623
    }
   },
   {
@@ -6475,7 +6482,7 @@
    "week": 17,
    "away": "PIT",
    "home": "TEN",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -2.5,
    "total": 38.5,
@@ -6491,7 +6498,7 @@
    },
    "ou": {
     "side": "over",
-    "prob": 0.525
+    "prob": 0.523
    }
   },
   {
@@ -6500,7 +6507,7 @@
    "week": 17,
    "away": "SEA",
    "home": "CAR",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": -3.5,
    "total": 45.5,
@@ -6525,44 +6532,44 @@
    "week": 17,
    "away": "WAS",
    "home": "JAX",
-   "loggedAt": "2026-12-31T23:46:12.136Z",
+   "loggedAt": "2027-01-01T07:20:45.180Z",
    "lockedAt": null,
    "spread": 6.5,
    "total": 43.5,
    "projMargin": 8,
-   "projTotal": 43.7,
+   "projTotal": 43.6,
    "ml": {
     "side": "home",
     "prob": 0.724
    },
    "ats": {
     "side": "home",
-    "prob": 0.545
+    "prob": 0.546
    },
    "ou": {
     "side": "over",
-    "prob": 0.505
+    "prob": 0.504
    }
   }
  ],
  "record": {
   "ml": {
-   "w": 130,
+   "w": 131,
    "l": 60,
    "p": 2
   },
   "ats": {
-   "w": 100,
+   "w": 101,
    "l": 85,
    "p": 7
   },
   "ou": {
-   "w": 89,
+   "w": 90,
    "l": 103,
    "p": 0
   },
   "atsConf": {
-   "w": 17,
+   "w": 18,
    "l": 17,
    "p": 1
   },
@@ -6572,7 +6579,7 @@
    "p": 0
   },
   "mlConf": {
-   "w": 53,
+   "w": 54,
    "l": 14,
    "p": 0
   }
